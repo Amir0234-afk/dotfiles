@@ -1,0 +1,25 @@
+* {
+  font-family: "MartianMono Nerd Font", monospace;
+  font-size: 12px;
+  border: none;
+  border-radius: 0;
+  min-height: 0;
+}
+window#waybar {
+  background: rgba(13, 10, 11, 0.88);
+  color: #c0b5b3;
+  border-bottom: 2px solid #950015;
+}
+#workspaces button { padding: 0 9px; color: #ba7267; background: transparent; }
+#workspaces button:hover { background: #281428; }
+#workspaces button.active { background: #950015; color: #ffffff; }
+#workspaces button.urgent { background: #ff5555; color: #0d0a0b; }
+#window { padding: 0 12px; color: #dadada; }
+#clock { color: #ff5555; }
+#custom-vpn, #network, #language, #wireplumber, #backlight, #battery, #tray { padding: 0 9px; }
+#custom-vpn.on { background: #57000b; color: #ffddaa; }
+#custom-vpn.off { background: #ff5555; color: #0d0a0b; }
+#network.disconnected, #wireplumber.muted { color: #ff5555; }
+#battery.warning { color: #ff8844; }
+#battery.critical { background: #ff5555; color: #0d0a0b; }
+tooltip { background: #0d0a0b; border: 1px solid #950015; }

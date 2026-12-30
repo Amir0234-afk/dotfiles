@@ -1,0 +1,41 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 32,
+  "modules-left": ["hyprland/workspaces", "hyprland/window"],
+  "modules-center": ["clock"],
+  "modules-right": ["custom/vpn", "network", "hyprland/language", "wireplumber", "backlight", "battery", "tray"],
+
+  "hyprland/workspaces": { "format": "{id}", "on-click": "activate" },
+  "hyprland/window": { "max-length": 50, "separate-outputs": true },
+  "clock": { "format": "{:%H:%M // %a %d %b}", "tooltip-format": "<tt>{calendar}</tt>" },
+
+  // Lit while Happ's TUN interface exists. Click opens Happ.
+  "custom/vpn": {
+    "exec": "~/.config/waybar/vpn.sh",
+    "return-type": "json",
+    "interval": 3,
+    "on-click": "/opt/happ/bin/Happ"
+  },
+  // Pinned to Wi-Fi, otherwise it would follow the default route onto the tunnel.
+  "network": {
+    "interface": "wl*",
+    "format-wifi": "WIFI {signalStrength}%",
+    "format-disconnected": "WIFI OFF",
+    "tooltip-format-wifi": "{essid}\n{ipaddr}",
+    "on-click": "nm-connection-editor"
+  },
+  "hyprland/language": { "format": "{}", "format-en": "EN", "format-fa": "FA" },
+  "wireplumber": {
+    "format": "VOL {volume}%",
+    "format-muted": "MUTED",
+    "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+  },
+  "backlight": { "format": "LUM {percent}%" },
+  "battery": {
+    "states": { "warning": 25, "critical": 10 },
+    "format": "BAT {capacity}%",
+    "format-charging": "CHG {capacity}%"
+  },
+  "tray": { "icon-size": 16, "spacing": 8 }
+}

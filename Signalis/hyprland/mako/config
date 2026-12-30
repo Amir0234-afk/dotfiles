@@ -1,0 +1,19 @@
+font=MartianMono Nerd Font 10
+background-color=#0d0a0be6
+text-color=#dadada
+border-color=#950015
+progress-color=over #57000b
+border-size=2
+border-radius=0
+padding=12
+margin=10
+width=360
+default-timeout=6000
+
+[urgency=low]
+border-color=#281428
+
+[urgency=critical]
+border-color=#ff5555
+text-color=#ff5555
+default-timeout=0

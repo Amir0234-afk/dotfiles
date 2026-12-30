@@ -1,0 +1,7 @@
+* { font-family: "MartianMono Nerd Font", monospace; font-size: 13px; }
+window { background-color: rgba(13, 10, 11, 0.93); border: 2px solid #950015; }
+#input { margin: 10px; padding: 8px; border: none; border-bottom: 2px solid #950015; border-radius: 0; background-color: #1a1113; color: #ff5555; }
+#entry { padding: 7px 12px; }
+#text { margin-left: 8px; color: #c0b5b3; }
+#entry:selected { background-color: #57000b; outline: none; }
+#text:selected { color: #ffddaa; }
